@@ -1,0 +1,61 @@
+# Data and weights (NEVER commit PHI or large binaries)
+data/**
+!data/.gitkeep
+weights/**
+!weights/.gitkeep
+*.nii
+*.nii.gz
+*.dcm
+*.mha
+*.mhd
+*.npz
+*.npy
+*.pt
+*.ckpt
+*.safetensors
+*.pth
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+venv/
+env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/*.ipynb_meta
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Logs and runs
+wandb/
+runs/
+lightning_logs/
+mlruns/
+outputs/
+logs/
+*.log
+
+# Local config
+.env
+.env.local
+secrets.yaml
